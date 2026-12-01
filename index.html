@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emired School · Compta</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111827'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>€</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="connexion" class="ecran-connexion" hidden>
+  <div class="carte-connexion">
+    <h1>EMIRED SCHOOL</h1>
+    <p class="gris">Connectez-vous à votre espace</p>
+    <form id="form-connexion">
+      <label>Email<input type="email" id="email-connexion" required placeholder="votre@email.com" autocomplete="email"></label>
+      <button class="btn noir" type="submit">Recevoir mon lien de connexion</button>
+    </form>
+    <p id="msg-connexion" class="gris petit"></p>
+  </div>
+</div>
+
+<div id="appli" class="appli" hidden>
+  <aside class="menu">
+    <div class="marque"><strong>EMIRED SCHOOL</strong><span>Suivi comptable</span></div>
+    <nav id="nav"></nav>
+    <div class="moi"><span id="moi-nom"></span><span id="moi-role" class="gris petit"></span>
+      <button id="deconnexion" class="lien">Déconnexion</button></div>
+  </aside>
+  <main id="page"></main>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="calculs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

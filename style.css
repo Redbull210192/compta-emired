@@ -1,4 +1,5 @@
 :root{--fond:#f6f7f9;--carte:#fff;--texte:#111827;--gris:#6b7280;--bord:#e5e7eb;--noir:#111827;--vert:#15803d;--rouge:#dc2626;--orange:#d97706;--bleu:#2563eb}
+[hidden]{display:none!important}
 *{box-sizing:border-box}
 body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;color:var(--texte);background:var(--fond)}
 h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:0 0 12px}
